@@ -48,7 +48,7 @@
         <div class="hero__copy reveal">
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Cloud &amp; Cyber Security Student · Madurai, India</p>
           <h1>Securing systems,<br /><span class="accent">one alert at a time.</span></h1>
-          <p class="lede">I'm Sam Stephen. I study cloud and cyber security with a focus on SOC operations, SIEM and AWS, and I build fast, secure websites from the ground up.</p>
+          <p class="lede">I'm Sam Stephen. I study cloud and cyber security with a focus on SOC operations, SIEM and AWS, and I build fast, secure websites through my studio, Obsidian Web.</p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="#work">View my work</a>
             <a class="btn btn--ghost" href="https://github.com/samstephendev" target="_blank" rel="noopener">
@@ -77,8 +77,8 @@
 
       <div class="container">
         <dl class="stats reveal">
-          <div><dt>Public repositories</dt><dd>10</dd></div>
-          <div><dt>Shipped web projects</dt><dd>9</dd></div>
+          <div><dt>Public repositories</dt><dd>12</dd></div>
+          <div><dt>Contributions in 2026</dt><dd>143</dd></div>
           <div><dt>Core stack</dt><dd class="stats__text">PHP · TS · JS · SQL</dd></div>
           <div><dt>Based in</dt><dd class="stats__text">Madurai, IN</dd></div>
         </dl>
@@ -95,7 +95,8 @@
         <div class="prose reveal">
           <p>I'm a cloud and cyber security student who likes understanding systems end to end: how they're built, how they're deployed, and how they're watched and defended once they're live.</p>
           <p>My security work centres on the blue-team side: monitoring and triaging alerts, working with SIEM tooling, hardening Linux hosts and automating the repetitive parts with Python. On the cloud side I work with AWS and containerised deployments.</p>
-          <p>Alongside that, I design and build websites for real businesses and events, usually in plain PHP, vanilla JavaScript or React with TypeScript. I keep them lean, with no unnecessary dependencies and with security headers, safe database access and clean configuration built in from the start.</p>
+          <p>Alongside my studies I run <a class="inline-link" href="https://github.com/samstephendev/Obsidian-Web" target="_blank" rel="noopener">Obsidian Web</a>, building production websites and web apps for real businesses and events, from PHP and MySQL e-commerce platforms to React and TypeScript apps. I keep them lean, with security headers, safe database access and clean configuration built in from the start.</p>
+          <p class="now"><span>Currently</span> deepening my SOC and cloud security skills<br /><span>Open to</span> internships, SOC analyst roles and freelance web projects</p>
         </div>
       </div>
     </section>
@@ -125,7 +126,7 @@
             <h3>Cloud &amp; infrastructure</h3>
             <p>Deploying and running services reliably across environments.</p>
             <ul class="tags">
-              <li>AWS</li><li>Linux</li><li>Docker</li><li>Render</li><li>Shared hosting</li>
+              <li>AWS</li><li>Linux</li><li>Docker</li><li>Bash</li><li>Git</li><li>Render</li>
             </ul>
           </article>
           <article class="card reveal">
@@ -133,9 +134,9 @@
               <svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
             <h3>Code &amp; web</h3>
-            <p>Scripting, automation and full-stack web builds without the bloat.</p>
+            <p>Automation scripts and full-stack web builds without the bloat.</p>
             <ul class="tags">
-              <li>Python</li><li>PHP 8</li><li>TypeScript</li><li>React</li><li>JavaScript</li><li>MySQL</li><li>HTML &amp; CSS</li>
+              <li>Python</li><li>PHP 8</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>React</li><li>Tailwind</li><li>Vite</li>
             </ul>
           </article>
         </div>
@@ -154,47 +155,78 @@
         </div>
 
         <div class="projects">
-          <a class="project project--feature reveal" href="https://github.com/samstephendev/Herbama-Fashions" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">E-commerce · Full stack</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>Heramba Fashion</h3>
-            <p>A premium kidswear store built on plain PHP 8 and MySQL (PDO) with no frameworks. It runs unchanged on XAMPP, Docker on Render with Aiven MySQL, and Hostinger production, driven entirely by environment config, with least-privilege database access, strict HTTPS and security headers.</p>
+          <article class="project project--feature reveal">
+            <div class="project__meta"><span class="project__type">E-commerce · Full stack</span><span class="project__badge">Live</span></div>
+            <h3><a class="project__link" href="https://heramba-fashion.onrender.com/" target="_blank" rel="noopener">Heramba Fashion</a></h3>
+            <p>A premium kidswear store built on plain PHP 8 and MySQL (PDO) with no frameworks. It runs unchanged on XAMPP, Docker on Render with Aiven MySQL, and Hostinger production, driven entirely by environment config, with CSRF protection, secure sessions, admin audit logging and strict security headers.</p>
             <ul class="tags tags--sm"><li>PHP 8</li><li>MySQL</li><li>Docker</li><li>Security headers</li></ul>
-          </a>
+            <div class="project__actions">
+              <a href="https://heramba-fashion.onrender.com/" target="_blank" rel="noopener">Live site ↗</a>
+              <a href="https://github.com/samstephendev/Heramba-Fashions" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
 
-          <a class="project project--feature reveal" href="https://github.com/samstephendev/Cyber-Nexus" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">Event site · Cyber security</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>Cyber Nexus '26</h3>
-            <p>The website for a state-level inter-collegiate meet run by the Department of Cloud Computing &amp; Cyber Security at NMSSVN College, Madurai, with a glitch-styled, terminal-inspired visual identity.</p>
-            <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          </a>
-
-          <a class="project reveal" href="https://github.com/samstephendev/Vibhavam" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">Storefront</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>Vaibhavam</h3>
-            <p>A wedding and event shop built as a modern single-page app with smooth, motion-driven UI.</p>
-            <ul class="tags tags--sm"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li></ul>
-          </a>
-
-          <a class="project reveal" href="https://github.com/samstephendev/Rival-Society" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">E-commerce</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>The Rival Society</h3>
-            <p>A streetwear store in plain PHP with sessions, mysqli and Razorpay payment integration.</p>
+          <article class="project project--feature reveal">
+            <div class="project__meta"><span class="project__type">E-commerce · Payments</span></div>
+            <h3><a class="project__link" href="https://github.com/samstephendev/Rival-Society" target="_blank" rel="noopener">The Rival Society</a></h3>
+            <p>A streetwear store in plain PHP with no framework or ORM: sessions, mysqli and a full Razorpay payment integration, set up to run on a standard XAMPP stack.</p>
             <ul class="tags tags--sm"><li>PHP</li><li>MySQL</li><li>Razorpay</li></ul>
-          </a>
+            <div class="project__actions">
+              <a href="https://github.com/samstephendev/Rival-Society" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
 
-          <a class="project reveal" href="https://github.com/samstephendev/Obsidian-Web" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">Brand site</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>Obsidian Web</h3>
-            <p>A dark, minimal marketing site for a website and web-app creation service.</p>
-            <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>Design</li></ul>
-          </a>
+          <article class="project reveal">
+            <div class="project__meta"><span class="project__type">Web app</span></div>
+            <h3><a class="project__link" href="https://github.com/samstephendev/Vibhavam" target="_blank" rel="noopener">Vaibhavam</a></h3>
+            <p>An event management platform and wedding shop, built as a modern single-page app with smooth, motion-driven UI.</p>
+            <ul class="tags tags--sm"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li></ul>
+            <div class="project__actions">
+              <a href="https://github.com/samstephendev/Vibhavam" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
 
-          <a class="project reveal" href="https://github.com/samstephendev/Void-Wear" target="_blank" rel="noopener">
-            <div class="project__meta"><span class="project__type">Frontend</span><span class="project__arrow" aria-hidden="true">↗</span></div>
-            <h3>VOIDWEAR</h3>
+          <article class="project reveal">
+            <div class="project__meta"><span class="project__type">Storefront</span><span class="project__badge project__badge--new">New</span></div>
+            <h3><a class="project__link" href="https://github.com/samstephendev/Kothai-Pookadai" target="_blank" rel="noopener">Kothai Pookadai</a></h3>
+            <p>A site for a flower and wedding store: handmade garlands, bouquets, and wedding stage and temple decor. A PHP API and a Flutter app are planned next.</p>
+            <ul class="tags tags--sm"><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
+            <div class="project__actions">
+              <a href="https://github.com/samstephendev/Kothai-Pookadai" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__meta"><span class="project__type">Frontend</span><span class="project__badge">Live</span></div>
+            <h3><a class="project__link" href="https://samstephendev.github.io/Void-Wear/" target="_blank" rel="noopener">VOIDWEAR</a></h3>
             <p>A multi-page streetwear storefront in vanilla ES modules, with shop filters, product pages and a demo login.</p>
             <ul class="tags tags--sm"><li>JavaScript</li><li>ES modules</li><li>CSS</li></ul>
-          </a>
+            <div class="project__actions">
+              <a href="https://samstephendev.github.io/Void-Wear/" target="_blank" rel="noopener">Live site ↗</a>
+              <a href="https://github.com/samstephendev/Void-Wear" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__meta"><span class="project__type">Event site · Cyber security</span></div>
+            <h3><a class="project__link" href="https://github.com/samstephendev/Cyber-Nexus" target="_blank" rel="noopener">Cyber Nexus '26</a></h3>
+            <p>The site for a state-level inter-collegiate tech meet run by the Department of Cloud Computing &amp; Cyber Security, NMSSVN College, Madurai.</p>
+            <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project__actions">
+              <a href="https://github.com/samstephendev/Cyber-Nexus" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
+
+          <article class="project project--studio reveal">
+            <div class="project__studio-copy">
+              <div class="project__meta"><span class="project__type">My studio</span></div>
+              <h3><a class="project__link" href="https://github.com/samstephendev/Obsidian-Web" target="_blank" rel="noopener">Obsidian Web</a></h3>
+              <p>The web development studio I run alongside my studies, building production websites and web apps for businesses. This is its dark, minimal brand site.</p>
+            </div>
+            <div class="project__actions">
+              <a href="https://github.com/samstephendev/Obsidian-Web" target="_blank" rel="noopener">Code ↗</a>
+            </div>
+          </article>
         </div>
 
         <ul class="more reveal" aria-label="More projects">
@@ -211,13 +243,10 @@
         <div class="contact reveal">
           <p class="kicker">04 / Contact</p>
           <h2>Let's build something secure.</h2>
-          <p class="lede">Open to internships, SOC and cloud security roles, and freelance web projects. The fastest way to reach me is through GitHub.</p>
+          <p class="lede">I'm happy to talk about security roles, internships or a website for your business. The best way to reach me is on LinkedIn or by email.</p>
           <div class="hero__cta">
-            <a class="btn btn--primary" href="https://github.com/samstephendev" target="_blank" rel="noopener">Message me on GitHub</a>
-            <!-- Add your email or LinkedIn here, e.g.
-            <a class="btn btn--ghost" href="mailto:you@example.com">Email</a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a>
-            -->
+            <a class="btn btn--primary" href="https://www.linkedin.com/in/sam-stephen-262976309/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            <a class="btn btn--ghost" href="mailto:obsidianwebofficial@gmail.com">obsidianwebofficial@gmail.com</a>
           </div>
         </div>
       </div>
@@ -227,7 +256,11 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p>© <span id="year">2026</span> Sam Stephen</p>
-      <p class="footer__mono">Madurai, India</p>
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="https://github.com/samstephendev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sam-stephen-262976309/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:obsidianwebofficial@gmail.com">Email</a>
+      </nav>
     </div>
   </footer>
 
